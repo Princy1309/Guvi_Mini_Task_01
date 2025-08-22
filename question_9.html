@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Elements with Default Values</title>
+</head>
+<body>
+  <h2>Form with Default Values</h2>
+
+  <form>
+    <!-- Text Input -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" value="John Doe"><br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" value="123456"><br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" value="john@example.com"><br><br>
+
+    <!-- Number -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" value="25"><br><br>
+
+    <!-- Date -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" value="2000-01-01"><br><br>
+
+    <!-- Radio Buttons -->
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male" checked> Male
+    <input type="radio" name="gender" value="female"> Female <br><br>
+
+    <!-- Checkboxes -->
+    <label>Hobbies:</label>
+    <input type="checkbox" name="hobby" value="reading" checked> Reading
+    <input type="checkbox" name="hobby" value="travel"> Travel
+    <input type="checkbox" name="hobby" value="music" checked> Music <br><br>
+
+    <!-- Select Dropdown -->
+    <label for="city">City:</label>
+    <select id="city">
+      <option value="delhi">Delhi</option>
+      <option value="mumbai" selected>Mumbai</option>
+      <option value="chennai">Chennai</option>
+    </select><br><br>
+
+    <!-- Textarea -->
+    <label for="message">Message:</label><br>
+    <textarea id="message">This is a default text.</textarea><br><br>
+
+    <!-- Range -->
+    <label for="volume">Volume:</label>
+    <input type="range" id="volume" min="0" max="100" value="70"><br><br>
+
+    <!-- Color -->
+    <label for="favcolor">Favorite Color:</label>
+    <input type="color" id="favcolor" value="#ff0000"><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

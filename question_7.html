@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadhaar Card</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            display:flex;
+            justify-content: center;
+            
+
+        }
+        .card{
+            width: 85.6mm;   /* real Aadhaar card width */
+            height: 53.98mm;
+            border: 2px solid;
+            border-radius: 8px;  
+        }
+        .header img {
+        height: 20px;
+        }
+        .head{
+            display: flex;
+            justify-content:space-between;
+            align-items: center;
+            padding-top: 0%;
+            border-bottom: 2px solid;
+            font-size: 12px;
+        }
+        .details{
+            display: flex;
+            justify-content:space-between;
+            padding-top: 15px;
+            margin-bottom: 20px;
+             
+        }
+        .img{
+            width: 30%;
+            text-align: center;
+        }
+        .img img{
+             width: 60px;
+            height: 70px;
+        }
+        .address{
+            width:70% ;
+            font-size: 13px;
+            padding-left: 20px;
+           
+        }
+        .address p{
+            margin: 3px 0;
+        }
+        .footer{
+            font-size: 15px;
+            text-align: center;
+            border-top: 2px solid;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="head">
+            <img src="" alt="India Logo">
+            <h3>आधार / Aadhaar</h3>
+            <img src="" alt="UIDAI Logo">
+
+        </div>
+        <div class="details">
+            <div class="img">
+                <img src="img.png" alt="Photo">
+            </div>
+            <div class="address">
+                <p><b>Name:</b> Princy</p>
+                <p><b>DOB:</b> 21/08/2025</p>
+                <p><b>Gender:</b> Female</p>
+                <p><b>Aadhaar No:</b> 1234 5678 9123</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>भारत सरकार / Government of India</p>
+        </div>
+
+    </div>
+</body>
+</html>
